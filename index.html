@@ -1,0 +1,311 @@
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  body {
+    background-color: #171717; 
+    color: #e8eaed;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .google-wrapper {
+    max-width: 500px; 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .search-header {
+    padding: 10px 5px;
+  }
+
+  .main-title {
+    font-size: 30px;
+    font-weight: 400;
+    color: #ffffff;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: #9aa0a6;
+    margin-top: 2px;
+    margin-bottom: 15px;
+  }
+
+  .tab-container {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #3c4043;
+    padding-bottom: 8px;
+  }
+
+  .tab {
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    background-color: #303134;
+    color: #e8eaed;
+  }
+
+  .tab.active {
+    background-color: #4f5b66; 
+    color: #ffffff;
+    border: 1px solid #8ab4f8;
+  }
+
+  /* Sweetener Media Grid - All Black and White Photos */
+  .media-grid {
+    display: flex;
+    gap: 4px;
+    height: 320px;
+    border-radius: 16px;
+    overflow: hidden;
+  }
+
+  .main-image {
+    flex: 1.3;
+    height: 100%;
+  }
+
+  .side-images {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    height: 100%;
+  }
+
+  .side-img-box {
+    flex: 1;
+    height: 50%;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Structural Content Cards */
+  .info-card {
+    background-color: #303134;
+    border-radius: 16px;
+    padding: 20px;
+  }
+
+  .card-title {
+    font-size: 18px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    color: #ffffff;
+  }
+
+  .card-sub {
+    font-size: 13px;
+    color: #9aa0a6;
+    margin-bottom: 20px;
+  }
+
+  .bio-text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #bdc1c6;
+  }
+
+  .bio-text strong {
+    color: #8ab4f8; 
+  }
+
+  /* Catalog Row Elements */
+  .brand-catalog-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .brand-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background-color: #202124;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #3c4043;
+  }
+
+  .brand-img-wrapper {
+    width: 65px;
+    height: 65px;
+    border-radius: 8px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background-color: #171717;
+  }
+
+  .brand-info h3 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 2px;
+  }
+
+  .brand-info p {
+    font-size: 12px;
+    color: #9aa0a6;
+    line-height: 1.4;
+  }
+
+  .additional-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid #3c4043;
+  }
+
+  .mini-tag {
+    background-color: #202124;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    color: #e8eaed;
+    border: 1px solid #3c4043;
+  }
+
+  /* Booking Input Fields */
+  .booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .booking-form input, .booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #202124;
+    border: 1px solid #3c4043;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+  }
+
+  .booking-form input:focus, .booking-form textarea:focus {
+    outline: none;
+    border-color: #8ab4f8;
+  }
+
+  .submit-btn {
+    background-color: #8ab4f8;
+    color: #202124;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 13px;
+  }
+</style>
+
+<div class="google-wrapper">
+  
+  <div class="search-header">
+    <h1 class="main-title">Conrad Mazina</h1>
+    <p class="subtitle">Ugandan dancer, activist, and garment engineer</p>
+    
+    <div class="tab-container">
+      <div class="tab active">Overview</div>
+      <div class="tab">Achievements</div>
+      <div class="tab">Brands</div>
+    </div>
+  </div>
+
+  <div class="media-grid">
+    <div class="main-image">
+      <img src="https://i.ibb.co/5xtgm7WX/image.png" alt="Conrad Mazina Portfolio Highlight">
+    </div>
+    <div class="side-images">
+      <div class="side-img-box">
+        <img src="https://i.ibb.co/WNYp00J0/image.png" alt="Conrad Mazina Profile Sitting">
+      </div>
+      <div class="side-img-box">
+        <img src="https://i.ibb.co/QvvK4w6Z/image.png" alt="Conrad Mazina Event Set">
+      </div>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <h2 class="card-title">Biography</h2>
+    <p class="bio-text">
+      <strong>Bamukunde Conrad</strong> (born May 5, 2006, in Kampala, Uganda) is an elite professional dancer and multi-disciplinary creative asset. His professional artistic career reached nationwide prominence when he secured the title of <strong>Best Afrobeat Dancer</strong> at the 2023 Uganda Dance Sport Federation (UDSF) National Championship. 
+    </p>
+    <p class="bio-text" style="margin-top: 10px;">
+      Over a standout 3-year career, he has seamlessly integrated high-energy commercial performance with sharp execution as a climate change activist, professional teleprompter, and structured garment engineer.
+    </p>
+  </div>
+
+  <div class="info-card">
+    <h2 class="card-title">Corporate Catalog & Partnerships</h2>
+    <p class="card-sub">Selected multi-sector brand activations and organizational campaigns:</p>
+    
+    <div class="brand-catalog-stack">
+      
+      <div class="brand-row">
+        <div class="brand-img-wrapper">
+          <img src="https://i.ibb.co/RGcpTtTz/image.png" alt="Climate Actions Now Campaign Asset">
+        </div>
+        <div class="brand-info">
+          <h3>Climate Actions Now Org</h3>
+          <p>Coordinating environmental activism campaigns, merging dance influence with urgent climate action initiatives.</p>
+        </div>
+      </div>
+
+      <div class="brand-row">
+        <div class="brand-img-wrapper">
+          <img src="https://i.ibb.co/xqjYNSNt/image.png" alt="Smirnoff Collaboration Asset">
+        </div>
+        <div class="brand-info">
+          <h3>Smirnoff</h3>
+          <p>High-profile commercial promotion, brand visibility alignments, and exclusive event performance integrations.</p>
+        </div>
+      </div>
+
+      <div class="brand-row">
+        <div class="brand-img-wrapper">
+          <img src="https://i.ibb.co/XZsLJpG0/image.png" alt="Tia Kids Africa Foundation Logo">
+        </div>
+        <div class="brand-info">
+          <h3>Tia Kids Africa Foundation</h3>
+          <p>Advocacy and creative alignment using dance and art directions for youth empowerment and development frameworks.</p>
+        </div>
+      </div>
+
+      <div class="additional-tags">
+        <span class="mini-tag">Mindz 256</span>
+        <span class="mini-tag">UDSF National Championship</span>
+        <span class="mini-tag">Artist Collaborations</span>
+        <span class="mini-tag">Educational Outreaches</span>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="info-card">
+    <h2 class="card-title">Bookings & Project Briefs</h2>
+    <form class="booking-form" onsubmit="event.preventDefault(); alert('Brief submitted directly to Conrad Mazina.');">
+      <input type="text" placeholder="Your Name or Organization" required>
+      <input type="email" placeholder="Professional Contact Email" required>
+      <textarea rows="4" placeholder="Specify campaign parameters, event requirements, performance scheduling, or design briefs..." required></textarea>
+      <button type="submit" class="submit-btn">Submit Brief</button>
+    </form>
+  </div>
+
+</div>
